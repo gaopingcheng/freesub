@@ -13,18 +13,16 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 02 - xiaohe
   type: vless
-  server: 2.27.171.13
+  server: 185.223.57.113
   port: 443
-  uuid: a560ae32-a2f9-4bcd-b1fc-e8b145c208fe
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sweetshop.freeprovider.online
-  network: ws
-  ws-opts:
-    path: /api/track/visits
-    headers:
-      Host: sweetshop.freeprovider.online
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: chrome
 - name: 🇵🇱 PL 03 - xiaohe
   type: ss
   server: 84.20.4.84
